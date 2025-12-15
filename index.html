@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RecipeGenius - Your Creative Cooking Assistant</title>
+    
+    <!-- Critical Image Preloads for Instant Home Page Rendering -->
+    <link rel="preload" as="image" href="https://image.pollinations.ai/prompt/realistic%20delicious%20food%20table%20spread%20feast%20photo?width=480&height=270&nologo=true&seed=hero_real">
+    <link rel="preload" as="image" href="https://image.pollinations.ai/prompt/fresh%20raw%20vegetables%20ingredients%20food%20photo?width=100&height=100&nologo=true&seed=icon_search_real">
+    <link rel="preload" as="image" href="https://image.pollinations.ai/prompt/delicious%20pasta%20bowl%20comfort%20food%20photo?width=100&height=100&nologo=true&seed=icon_mood_real">
+    <link rel="preload" as="image" href="https://image.pollinations.ai/prompt/gourmet%20fine%20dining%20plated%20food%20photo?width=100&height=100&nologo=true&seed=icon_plating_real">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;700;900&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              serif: ['"Playfair Display"', 'serif'],
+              sans: ['"Quicksand"', '"Lato"', 'sans-serif'],
+            },
+            colors: {
+              'pastel-bg': '#FDFBF7',
+              'pastel-card': '#FFFFFF',
+              'pastel-orange': '#FFB5A7',
+              'pastel-orange-dark': '#E5989B',
+              'pastel-green': '#B7E4C7',
+              'pastel-green-dark': '#74C69D',
+              'pastel-yellow': '#F9DCC4',
+              'text-main': '#4A4E69',
+              'text-dark': '#22223B',
+              'accent-vibrant': '#FF9F1C',
+            },
+            boxShadow: {
+              'soft': '0 4px 20px -2px rgba(0, 0, 0, 0.05)',
+              'soft-hover': '0 10px 25px -5px rgba(0, 0, 0, 0.1)',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #FDFBF7;
+        color: #4A4E69;
+      }
+      /* Custom scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #FDFBF7; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #FFB5A7; 
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #E5989B; 
+      }
+      .line-clamp-3 {
+        display: -webkit-box;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.9.6",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
